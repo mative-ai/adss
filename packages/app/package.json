@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@fontsource/poppins": "^5.3.0",
+    "@fontsource/poppins": "^5.3.1",
     "@mpc-simulator/worker": "*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
